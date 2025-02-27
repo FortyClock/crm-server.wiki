@@ -12,3 +12,8 @@
 - Для проведения ручных тестов [Postman](https://www.postman.com/)
 - Интеграционные тесты [pytest](https://docs.pytest.org/en/stable/)
 - Unit-тесты [googletest](https://github.com/google/googletest)
+
+## Клиент
+-
+-
+-
