@@ -14,4 +14,10 @@
 ![изображение](https://github.com/user-attachments/assets/fd101c20-e6a3-4a20-a38b-f8ccff3a3853)
 ## Блок карты
 ![изображение](https://github.com/user-attachments/assets/fc93c36c-693e-4ab8-9897-6343cdbb1216)
+## Пример запроса, который не прошел
+![изображение](https://github.com/user-attachments/assets/b7d060a1-313f-4750-b554-aa0bd8dd3f61)
+## Пример запроса, который прошел(только на ремонт, остальные запросы проходят автоматически)
+![изображение](https://github.com/user-attachments/assets/22f810f6-d759-454e-8396-8544c4ab25e1)
+
+
 
